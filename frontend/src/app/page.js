@@ -429,7 +429,7 @@ export default function Home() {
 
       {/* Main Body Grid */}
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 md:px-6 py-8 grid grid-cols-1 lg:grid-cols-4 gap-8">
-        
+
         {/* Score Card Panel */}
         <section className="lg:col-span-1 flex flex-col gap-6 order-first lg:order-last">
           <div className="glass-card bg-white border border-slate-200 rounded-xl p-5 shadow-xs">
@@ -501,7 +501,7 @@ export default function Home() {
 
         {/* Accordions */}
         <section className="lg:col-span-3 flex flex-col gap-6">
-          
+
           {/* Panel 1: Table 4A & 4B */}
           <div className="glass-card bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
             <button
@@ -706,7 +706,7 @@ export default function Home() {
                         </td>
                       ))}
                     </tr>
-                    
+
                     <tr className="bg-slate-50">
                       <td className="font-semibold text-slate-800" colSpan={8}>
                         Multiple Exit (N6)
@@ -1540,7 +1540,7 @@ export default function Home() {
 
             {activePanel === "4.7" && (
               <div className="p-6 animate-fade-in flex flex-col gap-8 text-xs">
-                
+
                 {/* 4.7.1 Societies list */}
                 <div className="border border-slate-200 rounded-lg p-4 bg-slate-50/20">
                   <h4 className="font-bold text-slate-800 border-b border-slate-200/60 pb-2 mb-3">
@@ -1592,7 +1592,7 @@ export default function Home() {
                   <h4 className="font-bold text-slate-800 border-b border-slate-200/60 pb-2 mb-3">
                     4.7.1.2 Events and Programs Organized
                   </h4>
-                  
+
                   {/* Form to add events */}
                   <div className="grid grid-cols-1 md:grid-cols-5 gap-2 mb-4 items-end">
                     <div>
@@ -1692,7 +1692,7 @@ export default function Home() {
                   <h4 className="font-bold text-slate-800 border-b border-slate-200/60 pb-2 mb-3">
                     4.7.2 Student's Participations in Professional Events (10 Marks)
                   </h4>
-                  
+
                   {/* Form to add participations */}
                   <div className="grid grid-cols-1 md:grid-cols-6 gap-2 mb-4 items-end">
                     <div>

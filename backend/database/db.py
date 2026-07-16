@@ -8,10 +8,13 @@ from typing import AsyncGenerator
 load_dotenv()
 
 DATABASE_URL=os.getenv("DATABASE_URL")
-if DATABASE_URL and "?" in DATABASE_URL:
-    # Split the URL at the '?' to separate the base credentials from the query arguments
-    base_url, _ = DATABASE_URL.split("?", 1)
-    DATABASE_URL = base_url
+if DATABASE_URL:
+    if DATABASE_URL.startswith("postgresql://"):
+        DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+asyncpg://", 1)
+    if "?" in DATABASE_URL:
+        # Split the URL at the '?' to separate the base credentials from the query arguments
+        base_url, _ = DATABASE_URL.split("?", 1)
+        DATABASE_URL = base_url
 
 # Initialize the engine cleanly, passing ssl=True via connect_args
 engine = create_async_engine(

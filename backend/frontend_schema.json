@@ -1,0 +1,243 @@
+{
+    "cay": {
+        "type": "str"
+    },
+    "years": {
+        "type": "object",
+        "columns": [
+            {
+                "name": "CAY",
+                "type": "str"
+            },
+            {
+                "name": "CAYm1",
+                "type": "str"
+            },
+            {
+                "name": "CAYm2",
+                "type": "str"
+            },
+            {
+                "name": "CAYm3",
+                "type": "str"
+            },
+            {
+                "name": "CAYm4",
+                "type": "str"
+            },
+            {
+                "name": "CAYm5",
+                "type": "str"
+            },
+            {
+                "name": "CAYm6",
+                "type": "str"
+            }
+        ]
+    },
+    "admissions": {
+        "type": "table_grouped",
+        "rows": [
+            "CAY",
+            "CAYm1",
+            "CAYm2",
+            "CAYm3",
+            "CAYm4",
+            "CAYm5",
+            "CAYm6"
+        ],
+        "columns": [
+            {
+                "name": "n",
+                "type": "number"
+            },
+            {
+                "name": "n1",
+                "type": "number"
+            },
+            {
+                "name": "n2",
+                "type": "number"
+            },
+            {
+                "name": "n3",
+                "type": "number"
+            },
+            {
+                "name": "n4",
+                "type": "number"
+            },
+            {
+                "name": "n52",
+                "type": "number"
+            },
+            {
+                "name": "n53",
+                "type": "number"
+            },
+            {
+                "name": "n54",
+                "type": "number"
+            },
+            {
+                "name": "n61",
+                "type": "number"
+            },
+            {
+                "name": "n62",
+                "type": "number"
+            },
+            {
+                "name": "n63",
+                "type": "number"
+            }
+        ]
+    },
+    "cohortProgression": {
+        "type": "table_grouped",
+        "rows": [
+            "CAY",
+            "CAYm1",
+            "CAYm2",
+            "CAYm3",
+            "CAYm4",
+            "CAYm5",
+            "CAYm6"
+        ],
+        "columns": [
+            {
+                "name": "y1",
+                "type": "number"
+            },
+            {
+                "name": "y2",
+                "type": "number"
+            },
+            {
+                "name": "y3",
+                "type": "number"
+            },
+            {
+                "name": "y4",
+                "type": "number"
+            }
+        ]
+    },
+    "academicPerformance": {
+        "type": "table_grouped",
+        "rows": [
+            "y1",
+            "y2",
+            "y3"
+        ],
+        "columns": [
+            {
+                "name": "CAYm1",
+                "type": "number"
+            },
+            {
+                "name": "CAYm2",
+                "type": "number"
+            },
+            {
+                "name": "CAYm3",
+                "type": "number"
+            }
+        ]
+    },
+    "placementInput": {
+        "type": "table_grouped",
+        "rows": [
+            "CAYm4",
+            "CAYm5",
+            "CAYm6"
+        ],
+        "columns": [
+            {
+                "name": "fs",
+                "type": "number"
+            },
+            {
+                "name": "x",
+                "type": "number"
+            },
+            {
+                "name": "y",
+                "type": "number"
+            },
+            {
+                "name": "z",
+                "type": "number"
+            }
+        ]
+    },
+    "societies": {
+        "type": "array",
+        "columns": []
+    },
+    "newSociety": {
+        "type": "str"
+    },
+    "events": {
+        "type": "array",
+        "columns": []
+    },
+    "newEvent": {
+        "type": "object",
+        "columns": [
+            {
+                "name": "year",
+                "type": "str"
+            },
+            {
+                "name": "society",
+                "type": "string"
+            },
+            {
+                "name": "name",
+                "type": "string"
+            },
+            {
+                "name": "level",
+                "type": "str"
+            },
+            {
+                "name": "date",
+                "type": "string"
+            }
+        ]
+    },
+    "participations": {
+        "type": "array",
+        "columns": []
+    },
+    "newParticipation": {
+        "type": "object",
+        "columns": [
+            {
+                "name": "year",
+                "type": "str"
+            },
+            {
+                "name": "student",
+                "type": "string"
+            },
+            {
+                "name": "event",
+                "type": "string"
+            },
+            {
+                "name": "level",
+                "type": "str"
+            },
+            {
+                "name": "date",
+                "type": "string"
+            },
+            {
+                "name": "award",
+                "type": "string"
+            }
+        ]
+    }
+}
