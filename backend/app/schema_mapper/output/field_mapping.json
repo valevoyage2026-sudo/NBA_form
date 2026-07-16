@@ -1,0 +1,230 @@
+{
+  "years.CAY": {
+    "status": "matched",
+    "table": "academic_years",
+    "column": "is_cay",
+    "confidence": 1.0
+  },
+  "years.CAYm1": {
+    "status": "matched",
+    "table": "academic_years",
+    "column": "is_caym1",
+    "confidence": 1.0
+  },
+  "years.CAYm2": {
+    "status": "matched",
+    "table": "academic_years",
+    "column": "is_caym2",
+    "confidence": 1.0
+  },
+  "years.CAYm3": {
+    "status": "unknown"
+  },
+  "years.CAYm4": {
+    "status": "unknown"
+  },
+  "years.CAYm5": {
+    "status": "unknown"
+  },
+  "years.CAYm6": {
+    "status": "unknown"
+  },
+  "admissions.n": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "sanctioned_intake_n",
+    "confidence": 1.0
+  },
+  "admissions.n1": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "students_admitted_n1",
+    "confidence": 1.0
+  },
+  "admissions.n2": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "lateral_entry_n2",
+    "confidence": 1.0
+  },
+  "admissions.n3": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "separate_division_n3",
+    "confidence": 1.0
+  },
+  "admissions.n4": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "supernumerary_n4",
+    "confidence": 1.0
+  },
+  "admissions.n52": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "admissions.n53": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "admissions.n54": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "admissions.n61": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "admissions.n62": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "admissions.n63": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "cohortProgression.y1": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "cohortProgression.y2": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "cohortProgression.y3": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "cohortProgression.y4": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "academicPerformance.CAYm1": {
+    "status": "matched",
+    "table": "academic_performance_year1",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "academicPerformance.CAYm2": {
+    "status": "matched",
+    "table": "academic_performance_year1",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "academicPerformance.CAYm3": {
+    "status": "matched",
+    "table": "academic_performance_year1",
+    "column": "id",
+    "confidence": 0.8
+  },
+  "placementInput.fs": {
+    "status": "matched",
+    "table": "placement_statistics",
+    "column": "final_year_students_fs",
+    "confidence": 1.0
+  },
+  "placementInput.x": {
+    "status": "matched",
+    "table": "placement_statistics",
+    "column": "placement_percentage",
+    "confidence": 1.0
+  },
+  "placementInput.y": {
+    "status": "matched",
+    "table": "placement_statistics",
+    "column": "average_placement_p",
+    "confidence": 1.0
+  },
+  "placementInput.z": {
+    "status": "matched",
+    "table": "placement_statistics",
+    "column": "placement_index_points",
+    "confidence": 1.0
+  },
+  "newEvent.year": {
+    "status": "matched",
+    "table": "admission_statistics",
+    "column": "academic_year_label",
+    "confidence": 0.95
+  },
+  "newEvent.society": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "newEvent.name": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "newEvent.level": {
+    "status": "computed",
+    "sources": [
+      "academic_years"
+    ]
+  },
+  "newEvent.date": {
+    "status": "computed",
+    "sources": [
+      "programs"
+    ]
+  },
+  "newParticipation.year": {
+    "status": "matched",
+    "table": "academic_years",
+    "column": "year_label",
+    "confidence": 0.95
+  },
+  "newParticipation.student": {
+    "status": "matched",
+    "table": "department_publications",
+    "column": "students_involved",
+    "confidence": 0.95
+  },
+  "newParticipation.event": {
+    "status": "matched",
+    "table": "department_publications",
+    "column": "publication_type",
+    "confidence": 0.95
+  },
+  "newParticipation.level": {
+    "status": "computed",
+    "sources": [
+      "admission_statistics"
+    ]
+  },
+  "newParticipation.date": {
+    "status": "matched",
+    "table": "programs",
+    "column": "created_at",
+    "confidence": 0.95
+  },
+  "newParticipation.award": {
+    "status": "computed",
+    "sources": [
+      "admission_statistics"
+    ]
+  }
+}
